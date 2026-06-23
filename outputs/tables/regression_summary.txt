@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                bmi_pct   R-squared:                       0.006
+Model:                            OLS   Adj. R-squared:                  0.005
+Method:                 Least Squares   F-statistic:                     71.07
+Date:                Tue, 23 Jun 2026   Prob (F-statistic):           3.81e-17
+Time:                        18:49:49   Log-Likelihood:                -60763.
+No. Observations:               12844   AIC:                         1.215e+05
+Df Residuals:                   12842   BIC:                         1.215e+05
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+const                59.6901      0.657     90.869      0.000      58.403      60.978
+total_screen_time     0.7058      0.084      8.430      0.000       0.542       0.870
+==============================================================================
+Omnibus:                     1425.032   Durbin-Watson:                   1.934
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1011.531
+Skew:                          -0.581   Prob(JB):                    2.23e-220
+Kurtosis:                       2.265   Cond. No.                         21.6
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

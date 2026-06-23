@@ -1,0 +1,21 @@
+==================================================
+PROJECT SUMMARY: SCREEN TIME VS ADOLESCENT BMI
+==================================================
+Data Source: Youth Risk Behavior Surveillance System (YRBS) 2007
+Total Valid Observations (n): 12844 students
+
+Key Variables Analyzed:
+- Independent Variable (X): Total Daily Screen Time (TV + Computer hours)
+- Dependent Variable (Y): BMI Percentile (BMIPCT)
+
+Core Findings:
+1. There is a statistically significant positive relationship between screen time and BMI percentile (p < 0.001).
+2. For the overall population, each additional hour of daily screen time predicts a 0.71 percentage point increase in BMI percentile.
+3. Subgroup analysis reveals that male students are more sensitive to screen time increases (steeper regression slope) than female students.
+
+Files Generated in Outputs:
+- /figures/screen_time_distribution.png
+- /figures/bmi_by_sex_boxplot.png
+- /figures/screen_time_vs_bmi_regression.png
+- /figures/screen_time_vs_bmi_by_sex.png
+- /tables/regression_summary.txt
